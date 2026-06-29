@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+    <link rel="stylesheet" href="./index1.css">
+</head>
+<body>
+    <h1>CSS Selectors Demonstration</h1>
+    <p class="highlight">This uses a class selector.</p>
+    <p id="special">This ID selector.</p>
+    <h3>Group Selector Heading</h3>
+    <p>This paragraph is also styled using the group selector.</p>
+    <div class="container">
+        <p>Descendant selector</p>
+    </div>
+
+    <!-- Child Selector -->
+    <div class="parent">
+        <p>This is a direct child paragraph.</p>
+        <div>
+            <p>This NOT a direct child.</p>
+        </div>
+    </div>
+
+    <h4>Adjacent Sibling Selector</h4>
+    <p>This paragraph comes immediately after h4.</p>
+    <p>This paragraph is not affected.</p>
+
+    <h5>General Sibling Selector</h5>
+    <div>A div element</div>
+    <p>general sibling</p>
+    <p>general sibling</p>
+</body>
+</html>

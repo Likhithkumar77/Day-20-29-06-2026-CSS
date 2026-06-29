@@ -1,0 +1,43 @@
+/* Create a webpage demonstrating each selector. */
+
+
+* {
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    color: blue;
+}
+
+.highlight {
+    color: green;
+    font-weight: bold;
+}
+
+#special {
+    background-color: yellow;
+    padding: 10px;
+}
+
+h3, p {
+    color: brown;
+}
+
+.container p {
+    background-color: lightgray;
+}
+
+.parent > p {
+    color: red;
+}
+
+h4 + p {
+    color: purple;
+}
+
+h5 ~ p {
+    color: orange;
+}
+
+
+
